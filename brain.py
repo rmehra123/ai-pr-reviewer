@@ -1,4 +1,5 @@
 from groq import Groq
+import os
 
 # 1. Initialize the Groq client
 # --- PASTE YOUR GROQ API KEY BELOW ---

@@ -2,6 +2,7 @@ from github import Github, Auth
 import tree_sitter_python
 from tree_sitter import Language, Parser
 from groq import Groq
+import os
 
 # --- 1. SETUP YOUR KEYS ---
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "YOUR_GITHUB_TOKEN")
