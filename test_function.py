@@ -5,3 +5,7 @@ def process_data(data):
         if data[i] != None:
             res.append(data[i] * 2)
     return res
+    def calculate_total(price, tax):
+    # Intentional bug: subtracting tax instead of adding
+    return price - tax
+    
